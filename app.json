@@ -1,0 +1,38 @@
+{
+  "id": "bentopdf",
+  "recipe": "bentopdf-v1",
+  "version": "2.8.12.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-bentopdf#readme",
+  "official": "https://github.com/alam00000/bentopdf",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "BentoPDF",
+      "auth": "BentoPDF contributors",
+      "descript": "Merge, split and convert PDFs in your browser using a toolkit hosted on your NAS.",
+      "important": "Open port 18791. Some tools download processing components when opened for the first time.",
+      "release_note": "Initial TOS package for BentoPDF 2.8.12."
+    },
+    "zh-cn": {
+      "name": "BentoPDF",
+      "auth": "BentoPDF contributors",
+      "descript": "在 NAS 上部署 PDF 工具，在浏览器内合并、拆分和转换 PDF。",
+      "important": "通过 18791 端口打开工具。部分功能首次使用时需要下载处理组件。",
+      "release_note": "首次发布 BentoPDF 2.8.12 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "BentoPDF",
+      "auth": "BentoPDF contributors",
+      "descript": "在 NAS 上部署 PDF 工具，在瀏覽器內合併、分割和轉換 PDF。",
+      "important": "透過連接埠 18791 開啟工具。部分功能首次使用時需要下載處理元件。",
+      "release_note": "首次發佈 BentoPDF 2.8.12 的 TOS 安裝套件。"
+    }
+  }
+}
